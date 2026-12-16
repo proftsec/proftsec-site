@@ -924,7 +924,7 @@ draft: false
 
     var score = 100;
     idlcSystems.forEach(function(s) {
-      score -= (Math.min(s.dormRate * 0.4, 15) + Math.min((s.offboardGaps / Math.max(s.total,1)) * 200, 12) + (s.auditOverdue ? 8 : 0)) / idlcSystems.length;
+      score -= (Math.min(s.dormRate * 0.4, 15) + Math.min((s.offboardGaps / Math.max(s.total,1)) * 200, 12) + (s.auditOverdue ? 8 : 0)) / idlcSystems.length *(100 /35);
     });
     score = Math.max(0, Math.min(100, Math.round(score)));
 
