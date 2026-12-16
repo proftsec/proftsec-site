@@ -202,7 +202,7 @@ The value of the tool is running it consistently. Export the JSON after each rev
 
 Over a few cycles you'll start to see patterns. A system that's always overdue on audits is an ownership problem. One that keeps generating offboarding gaps is a process or tooling problem. The tool makes those patterns visible so you know where to focus.
 
-If you want more background on why these gaps exist in the first place, the post on [identity lifecycle gaps](/blog/the-identity-lifecycle-gaps-nobodys-talking-about/) goes deeper on the structural failure modes.
+If you want more background on why these gaps exist in the first place, the post on [identity lifecycle gaps](/blog/identity-lifecycle-gaps/) goes deeper on the structural failure modes.
 
 Otherwise, go run the assessment.
 
