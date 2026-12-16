@@ -1,22 +1,10 @@
 ---
-title: "Proftsec"
+title: "Welcome to Proftsec"
 description: "Cybersecurity education, hands-on labs, and real-world insights from a practitioner who also teaches."
 date: 2025-01-01
 draft: false
 type: "page"
 ---
-
-<!-- Hero Section -->
-<div class="hero">
-  <h1>Cybersecurity That Goes Deeper Than the Certification</h1>
-  <h2>Cybersecurity | Data Analytics | Emerging Tech</h2>
-  <p>Most cybersecurity content teaches you to pass a test. This site teaches you to think like a practitioner. Built by a cybersecurity educator and program director with real-world experience in incident response, risk assessment, identity governance, and hands-on lab design.</p>
-  <p><strong>11 hands-on lab tracks. 25+ original posts. One practitioner's perspective.</strong></p>
-  <div class="hero-buttons">
-    <a href="/blog" class="button">Read the Blog</a>
-    <a href="/projects" class="button">Explore the Labs</a>
-  </div>
-</div>
 
 # Cybersecurity That Goes Deeper Than the Certification
 
@@ -26,7 +14,7 @@ Proftsec is built by a cybersecurity educator and program director with real-wor
 
 **23 hands-on labs across 5 tracks. 32 original posts. One practitioner's perspective.**
 
-[Read the Blog](/blog) · [Explore the Labs](/projects) · [Curated Listening](/podcasts)
+[Read the Blog](/blog) · [Explore the Labs](/projects)
 
 ---
 
@@ -69,14 +57,6 @@ Recent posts worth reading:
 
 ---
 
-## Curated Listening
-
-Not every great cybersecurity conversation happens on this site. The podcasts section features a curated selection of shows worth your time, including discussions on organizational readiness, real-world breaches, and the darker corners of the internet.
-
-[Explore the List →](/podcasts)
-
----
-
 ## Who This Is For
 
 **Students entering the field:** The labs here are structured the way real jobs work. You won't just follow steps. You'll understand why each step matters. Start with the [Foundational Skills track](/projects/foundational-skills/) and build from there.
@@ -91,12 +71,8 @@ Not every great cybersecurity conversation happens on this site. The podcasts se
 
 New posts, lab updates, and the occasional deep dive delivered to your inbox. No noise, no marketing. Just the content when it's ready.
 
-{{< rawhtml >}}
-<div style="margin: 1.5rem 0;">
-  <!-- Replace this with your Beehiiv or preferred embed code -->
-  <p><em>Newsletter signup coming soon. In the meantime, follow along on <a href="https://github.com/proftsec">GitHub</a> or <a href="https://linkedin.com/in/christopher-taylor-00a73930">LinkedIn</a>.</em></p>
-</div>
-{{< /rawhtml >}}
+<!-- Replace the line below with your Beehiiv embed code when ready -->
+*Newsletter signup coming soon. In the meantime, follow along on [GitHub](https://github.com/proftsec) or [LinkedIn](https://linkedin.com/in/christopher-taylor-00a73930).*
 
 ---
 
