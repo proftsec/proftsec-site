@@ -7,6 +7,7 @@ theme = ""
   pagerSize = 1000
 
 [params]
+  images = ["images/social-card.png"]
   favicon = "favicon.ico"
   description = "Cybersecurity Insights and Projects"
   mainSections = ["_index"]
